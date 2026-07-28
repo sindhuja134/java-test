@@ -12,7 +12,7 @@ public class Main {
 		System.out.println("Enter your intial deposit balance: ");
 		double balance=sc.nextDouble();
 		BankApplication account=new BankApplication(name,address,phone ,balance);
-		int option;
+		int option;  
 		do {
 			System.out.println("\n**** Select an option from below ****");
 			System.out.println("1. Withdraw");

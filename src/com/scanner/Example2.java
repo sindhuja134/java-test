@@ -8,7 +8,7 @@ public class Example2 {
 		String gender=sc.next();
 		System.out.println("Enter age: ");
 		int age=sc.nextInt();
-		if(age>=23 && gender.equals("female")||(age>=27&&gender.equals("male"))) {
+		if(age>=23 && gender.equals("female")||(age>=27&& gender.equals("male"))) {
 			System.out.println("Eligible for voting");
 		}else {
 			System.out.println("Not eligible for voting");
